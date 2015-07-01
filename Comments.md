@@ -23,3 +23,5 @@ Comments can be attached to following objects:
 * enum constant
 * service
 * service method
+
+**Note about `/* */` comments:** this style of comments is supported by parser but these comments are not accessible in generator.
