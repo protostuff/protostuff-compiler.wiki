@@ -7,7 +7,7 @@ usage: protostuff-compiler [options] proto_files
                           imports.  May be specified multiple times;
                           directories will be searched in order.  If not
                           given, the current working directory is used.
- -o,--output <name>       Specify an output location for saving generated
+ -o,--output <name>       Specify an output directory for saving generated
                           files.
  -t,--template <name>     Specify an output for compiler:
                           * html - generate HTML documentation from given
