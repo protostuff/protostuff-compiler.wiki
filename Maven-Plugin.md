@@ -6,19 +6,23 @@ This is the most trivial case: you have single maven module with proto files and
 Assume that proto files are stored in `${project.basedir}/src/main/proto`. Then configuration should look like this:
 
 ```xml
-<plugin>
-    <groupId>io.protostuff</groupId>
-    <artifactId>protostuff-compiler-maven-plugin</artifactId>
-    <version>2.0.0-SNAPSHOT</version>
-    <executions>
-        <execution>
-            <id>html</id>
-            <goals>
-                <goal>html</goal>
-            </goals>
-        </execution>
-    </executions>
-</plugin>
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>io.protostuff</groupId>
+                <artifactId>protostuff-maven-plugin</artifactId>
+                <version>2.0.0-alpha1</version>
+                <executions>
+                    <execution>
+                        <id>html</id>
+                        <goals>
+                            <goal>html</goal>
+                        </goals>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
 ```
 
 Plugin defaults:
@@ -72,8 +76,8 @@ Then:
 ```xml
 <plugin>
     <groupId>io.protostuff</groupId>
-    <artifactId>protostuff-compiler-maven-plugin</artifactId>
-    <version>2.0.0-SNAPSHOT</version>
+    <artifactId>protostuff-maven-plugin</artifactId>
+    <version>2.0.0-alpha1</version>
     <executions>
         <execution>
             <id>html</id>
