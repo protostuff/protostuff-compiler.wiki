@@ -1,4 +1,4 @@
-In many cases we need to do calculations in a generator template, what in general should be avoided.
+In many cases we need to calculate something in a generator template, what in general should be avoided.
 Instead, custom object properties should be used. This way we are separating complex logic from templates - they should contain minimum logic.
 
 ```java
