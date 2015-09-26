@@ -13,7 +13,7 @@ delegate = compilerFactory.create("io/protostuff/generator/java/message.stg", re
 
 Methods that provide values for custom properties are normal java methods:
 
-```
+```java
 public static String javaPackage(Proto proto) {
     DynamicMessage.Value javaPackage = proto.getOptions().get("java_package");
     if (javaPackage != null) {
