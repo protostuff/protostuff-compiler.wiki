@@ -9,16 +9,18 @@ Sample configuration:
     <version>0.5.2</version>
     <executions>
         <execution>
-            <phase>generate-test-sources</phase>
+            <phase>generate-sources</phase>
             <goals>
                 <goal>format</goal>
             </goals>
             <configuration>
                 <directories>
-                    <directory>${project.build.directory}/generated-test-sources/proto</directory>
+                    <directory>${project.build.directory}/generated-sources/proto</directory>
                 </directories>
             </configuration>
         </execution>
     </executions>
 </plugin>
-``` 
+```
+
+Please note that `formatter-maven-plugin` configuration should be declared after `protostuff-maven-plugin`.
