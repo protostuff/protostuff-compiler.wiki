@@ -1,6 +1,10 @@
 Parser supports C/C++-style `//` comments syntax.
 
 ```proto
+// Header.
+// Proto file comments(first header block) is attached to `Proto`.
+syntax = "proto3";
+
 message Request {
   // This comment is attached to `foo`
   string foo = 1; 
