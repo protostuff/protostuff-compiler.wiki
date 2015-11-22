@@ -16,6 +16,7 @@ Parser automatically removes leading spaces from all comments if all lines has c
 
 Comments can be attached to following objects:
 
+* proto
 * message
 * message field
 * oneof
@@ -24,4 +25,6 @@ Comments can be attached to following objects:
 * service
 * service method
 
+Comments attached to `Proto` instance should be first consecutive block of the comments in the file (empty line breaks comment block). Only one block is attached to `Proto`.
+ 
 **Note about `/* */` comments:** this style of comments is supported by parser but these comments are not accessible in generator.
