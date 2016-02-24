@@ -29,7 +29,7 @@ Plugin defaults:
 
 | Option   | Default value                                  |
 |----------|------------------------------------------------|
-| `source` | `src/main/proto`                               |
+| `source` | Depends on phase: `src/main/proto` for `generate-sources` and `src/test/proto` for `generate-test-sources`|
 | `target` | `${project.build.directory}/generated-html`    |
 
 ## Complex and multi-module projects
