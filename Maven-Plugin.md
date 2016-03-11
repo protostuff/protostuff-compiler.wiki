@@ -1,3 +1,12 @@
+# Generate Java code
+
+| Option   | Default value                                  |
+|----------|------------------------------------------------|
+| `source` | Depends on phase: `src/main/proto` for `generate-sources` and `src/test/proto` for `generate-test-sources`|
+| `target` | `${project.build.directory}/generated-sources/proto`    |
+| `rpcReturnType` | `java.util.concurrent.CompletableFuture` |
+
+
 # Generate HTML documentation
 
 ## Simple project with single module
