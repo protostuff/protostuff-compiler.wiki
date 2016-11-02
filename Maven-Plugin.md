@@ -101,3 +101,32 @@ Then:
     </executions>
 </plugin>
 ```
+
+## Static Documentation
+
+You can add static markdown pages to the generated documentation.
+
+Example:
+
+```xml
+<execution>
+    <id>generate-proto-documentation</id>
+    <phase>generate-sources</phase>
+    <goals>
+        <goal>html</goal>
+    </goals>
+    <configuration>
+        <source>${project.build.directory}/client-package-proto</source>
+        <pages>
+            <page>
+                <name>Index</name>
+                <file>${project.basedir}/index.md</file>
+            </page>
+            <page>
+                <name>Changelog</name>
+                <file>${project.basedir}/changelog.md</file>
+            </page>
+        </pages>
+    </configuration>
+</execution>
+```
